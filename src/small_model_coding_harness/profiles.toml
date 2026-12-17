@@ -1,0 +1,45 @@
+# Built-in profiles. The longest `match` (a substring of the model name) wins; `default` applies when nothing matches.
+# Copy this file, edit it and pass --profiles FILE. Unknown keys are errors.
+
+[default]
+match = ""
+context_window = 8192
+tool_result_cap = 4000
+fit_at = 0.8
+one_call_per_turn = true
+thinking_budget = 0
+
+[qwen3]
+match = "qwen3"
+temperature = 0.2
+context_window = 32768
+tool_result_cap = 6000
+fit_at = 0.8
+one_call_per_turn = true
+thinking_budget = 2048
+disable_thinking_patch = { chat_template_kwargs = { enable_thinking = false } }
+
+[llama3]
+match = "llama3"
+temperature = 0.2
+context_window = 16384
+tool_result_cap = 5000
+fit_at = 0.8
+one_call_per_turn = true
+
+[deepseek-r1]
+match = "deepseek-r1"
+temperature = 0.3
+context_window = 32768
+tool_result_cap = 5000
+one_call_per_turn = true
+thinking_budget = 3000
+disable_thinking_patch = { chat_template_kwargs = { enable_thinking = false } }
+
+[gemma]
+match = "gemma"
+temperature = 0.2
+context_window = 8192
+tool_result_cap = 3500
+fit_at = 0.75
+one_call_per_turn = true
