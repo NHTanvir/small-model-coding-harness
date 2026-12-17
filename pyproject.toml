@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "small-model-coding-harness"
+version = "0.1.0"
+description = "Make small local LLMs reliable in any coding agent: an OpenAI-compatible proxy that repairs tool calls, caps tool output, fits the context and stops thinking loops. Stdlib only."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+authors = [{ name = "NHTanvir" }]
+keywords = ["llm", "local-llm", "tool-calling", "ollama", "llama-cpp", "proxy", "coding-agent", "openai-compatible"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Typing :: Typed"]
+
+[project.scripts]
+small-model-coding-harness = "small_model_coding_harness.cli:main"
+smch = "small_model_coding_harness.cli:main"
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.7", "mypy==2.4.1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/small_model_coding_harness"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+preview = true
+explicit-preview-rules = true
+select = ["E", "F", "I", "UP", "B", "PLW1514"]
+ignore = ["E501"]
+
+[tool.mypy]
+strict = true
+files = ["src"]

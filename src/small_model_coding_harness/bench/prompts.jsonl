@@ -1,0 +1,30 @@
+{"id": "p01", "prompt": "Show me the contents of README.md.", "expect": {"name": "read_file", "args": {"path": "README.md"}}}
+{"id": "p02", "prompt": "Show me the contents of src/main.py.", "expect": {"name": "read_file", "args": {"path": "src/main.py"}}}
+{"id": "p03", "prompt": "Show me the contents of package.json.", "expect": {"name": "read_file", "args": {"path": "package.json"}}}
+{"id": "p04", "prompt": "Show me the contents of config/settings.toml.", "expect": {"name": "read_file", "args": {"path": "config/settings.toml"}}}
+{"id": "p05", "prompt": "Show me the contents of tests/test_app.py.", "expect": {"name": "read_file", "args": {"path": "tests/test_app.py"}}}
+{"id": "p06", "prompt": "Show me the contents of docs/guide.md.", "expect": {"name": "read_file", "args": {"path": "docs/guide.md"}}}
+{"id": "p07", "prompt": "Show me the contents of Makefile.", "expect": {"name": "read_file", "args": {"path": "Makefile"}}}
+{"id": "p08", "prompt": "Show me the contents of pyproject.toml.", "expect": {"name": "read_file", "args": {"path": "pyproject.toml"}}}
+{"id": "p09", "prompt": "What files are in the folder src?", "expect": {"name": "list_dir", "args": {"path": "src"}}}
+{"id": "p10", "prompt": "What files are in the folder tests?", "expect": {"name": "list_dir", "args": {"path": "tests"}}}
+{"id": "p11", "prompt": "What files are in the folder .?", "expect": {"name": "list_dir", "args": {"path": "."}}}
+{"id": "p12", "prompt": "What files are in the folder lib?", "expect": {"name": "list_dir", "args": {"path": "lib"}}}
+{"id": "p13", "prompt": "Run this command: npm test", "expect": {"name": "run_command", "args": {"command": "npm test"}}}
+{"id": "p14", "prompt": "Run this command: git status", "expect": {"name": "run_command", "args": {"command": "git status"}}}
+{"id": "p15", "prompt": "Run this command: pytest -q", "expect": {"name": "run_command", "args": {"command": "pytest -q"}}}
+{"id": "p16", "prompt": "Run this command: ls -la", "expect": {"name": "run_command", "args": {"command": "ls -la"}}}
+{"id": "p17", "prompt": "Run this command: python --version", "expect": {"name": "run_command", "args": {"command": "python --version"}}}
+{"id": "p18", "prompt": "Run this command: cargo build", "expect": {"name": "run_command", "args": {"command": "cargo build"}}}
+{"id": "p19", "prompt": "Find where 'TODO' appears in the code.", "expect": {"name": "search_files", "args": {"pattern": "TODO"}}}
+{"id": "p20", "prompt": "Find where 'FIXME' appears in the code.", "expect": {"name": "search_files", "args": {"pattern": "FIXME"}}}
+{"id": "p21", "prompt": "Find where 'def main' appears in the code.", "expect": {"name": "search_files", "args": {"pattern": "def main"}}}
+{"id": "p22", "prompt": "Find where 'import os' appears in the code.", "expect": {"name": "search_files", "args": {"pattern": "import os"}}}
+{"id": "p23", "prompt": "Create a file hello.txt that contains the word hello.", "expect": {"name": "write_file", "args": {"path": "hello.txt", "content": "hello"}}}
+{"id": "p24", "prompt": "Write 'ok' into status.txt.", "expect": {"name": "write_file", "args": {"path": "status.txt", "content": "ok"}}}
+{"id": "p25", "prompt": "Create notes/todo.md containing '- buy milk'.", "expect": {"name": "write_file", "args": {"path": "notes/todo.md", "content": "- buy milk"}}}
+{"id": "p26", "prompt": "In app.py replace 'localhost' with '0.0.0.0'.", "expect": {"name": "edit_file", "args": {"path": "app.py", "old": "localhost", "new": "0.0.0.0"}}}
+{"id": "p27", "prompt": "In main.go rename 'oldName' to 'newName'.", "expect": {"name": "edit_file", "args": {"path": "main.go", "old": "oldName", "new": "newName"}}}
+{"id": "p28", "prompt": "In config.json change 'debug: true' to 'debug: false'.", "expect": {"name": "edit_file", "args": {"path": "config.json", "old": "debug: true", "new": "debug: false"}}}
+{"id": "p29", "prompt": "What time is it right now?", "expect": {"name": "get_time", "args": {}}}
+{"id": "p30", "prompt": "Tell me the current time.", "expect": {"name": "get_time", "args": {}}}
